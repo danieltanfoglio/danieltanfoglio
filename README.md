@@ -24,13 +24,5 @@ Sviluppatore con una forte passione per il **gaming classico**. Mi piace esplora
 
 ---
 
-## 📬 Connettiamoci
-Ecco i miei riferimenti per scambiare due chiacchiere su codice o gaming:
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/tanfogliodanieel/)
-[![Telegram](https://img.shields.io/badge/Telegram-%2324A1DE.svg?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/taafno/)
-
----
-
 ### ⌨️ Status:
 `Compiling my next ideas...`
